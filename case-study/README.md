@@ -35,10 +35,13 @@
 </div>
 
 The *Lurbased* mascotte
-has been case tested against
+proves at 1th September 2026
 Microsoft ChatGPT,
 Google Gemini and
-XAI Grok.
+XAI Grok are not able to
+understand the content of a picture
+in case it gets rotated 180 degrees
+and slightly differently colored.
 
 ### Google Gemini
 
