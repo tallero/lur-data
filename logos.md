@@ -31,9 +31,9 @@ Lurbased is Lur mascotte.
 <div
    align="center">
   <a
-     href="evmfs-square.png">
+     href="lurbased.png">
     <img
-       src="evmfs-square.png"
+       src="lurbased.png"
        width="500"
     />
   </a>

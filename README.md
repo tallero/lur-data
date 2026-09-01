@@ -42,6 +42,8 @@ This repository contains the
   https://github.com/themartiancompany/lur)
 (`lur`) static binary data.
 
+- [Lurbased case study](
+    case-study/README.md)
 - [Logos](
      logos.md)
 

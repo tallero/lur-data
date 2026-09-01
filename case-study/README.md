@@ -26,11 +26,44 @@
 
 # Lurbased case study
 
+<div
+   align="center">
+  <img
+     src="../lurbased.png"
+     width="500"
+  />
+</div>
+
 The *Lurbased* mascotte
 has been case tested against
 Microsoft ChatGPT,
 Google Gemini and
 XAI Grok.
+
+### Google Gemini
+
+Gemini has no link sharing
+function.
+
+##### English
+
+<div
+   align="center">
+  <img
+     src="gemini/en.png"
+     width="500"
+  />
+</div>
+
+##### Italian
+
+<div
+   align="center">
+  <img
+     src="gemini/it.png"
+     width="500"
+  />
+</div>
 
 ### Microsoft ChatGPT
 
@@ -87,8 +120,6 @@ XAI Grok.
     />
   </a>
 </div>
-
-
 
 ### License
 
