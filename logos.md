@@ -26,7 +26,9 @@
 
 # Lurbased
 
-Lurbased is Lur mascotte.
+Lùrbasèd is Lur
+[mascotte](
+  case-study/README.md).
 
 <div
    align="center">
@@ -39,6 +41,7 @@ Lurbased is Lur mascotte.
   </a>
 </div>
 
+Lur
 
 ### License
 
