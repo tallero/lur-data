@@ -24,7 +24,35 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Lurbased
+# Lur logos
+
+A square logo.
+
+<div
+   align="center">
+  <a
+     href="lur.png">
+    <img
+       src="lur.png"
+       width="500"
+    />
+  </a>
+</div>
+
+A landscape logo.
+
+<div
+   align="center">
+  <a
+     href="lurscape.png">
+    <img
+       src="lurscape.png"
+       width="500"
+    />
+  </a>
+</div>
+
+## Lurbased
 
 Lùrbasèd is Lur
 [mascotte](
@@ -41,11 +69,13 @@ Lùrbasèd is Lur
   </a>
 </div>
 
-Lur
+[Static data repository homepage](
+  https://lur.data.humaninstrumentalityproject.org)
 
 ### License
 
 The Local User Repository (`lur`)
 is written and developed by Pellegrino Prevete
 and released under the terms of the
-GNU Affero General Public License version 3.
+[GNU Affero General Public License version 3](
+  COPYING).
